@@ -1,0 +1,35 @@
+{
+  "title": "Contact",
+  "subtitle": "Have an idea, job opportunity or question? Feel free to reach out.",
+
+  "info": {
+    "title": "Contact Information",
+    "locationLabel": "Location",
+    "location": "Ukraine",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "availabilityLabel": "Availability",
+    "availability": "Open to new opportunities and collaborations"
+  },
+
+  "social": {
+    "title": "Find me online",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+
+  "form": {
+    "title": "Send a Message",
+    "name": "Your name",
+    "email": "Your email",
+    "message": "Your message",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Your message has been sent successfully!",
+    "error": "Something went wrong. Please try again."
+  },
+
+  "cta": {
+    "title": "Let's build something great together."
+  }
+}

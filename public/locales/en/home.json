@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "title": "Hi, I'm Ostap Kushnir — Frontend Developer",
+    "subtitle": "I build responsive, user-friendly web applications using React, TypeScript and modern frontend tools.",
+    "about": "Frontend developer with 1.5 years of experience creating responsive interfaces, working with APIs and building interactive web apps."
+  },
+
+  "stats": {
+    "experience": "1.5+ years experience",
+    "projects": "4+ completed projects",
+    "codewars": "169 Codewars tasks solved",
+    "focus": "React & modern frontend"
+  },
+
+  "whatIDo": {
+    "title": "What I Do",
+    "ui": {
+      "title": "UI Development",
+      "desc": "Building responsive, accessible and clean interfaces with modern CSS and component-based architecture."
+    },
+    "react": {
+      "title": "React Applications",
+      "desc": "Creating scalable React applications with routing, state management and reusable logic."
+    },
+    "api": {
+      "title": "API Integration",
+      "desc": "Working with REST APIs, handling loading states, errors and data transformation."
+    }
+  },
+
+  "technologies": {
+    "title": "Technologies which I know"
+  },
+
+  "featured": {
+    "title": "Featured Projects",
+    "subtitle": "Some of the projects I've worked on recently.",
+    "cta": "See all projects"
+  },
+
+  "ctaBlock": {
+    "title": "Have an idea or opportunity?",
+    "subtitle": "Let's build something great together."
+  }
+}

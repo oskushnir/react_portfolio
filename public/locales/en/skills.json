@@ -1,0 +1,85 @@
+{
+  "title": "Skills",
+  "subtitle": "Technologies, tools and engineering approaches I use in my work.",
+
+  "categories": {
+    "frontend": {
+      "title": "Frontend Development",
+      "items": [
+        "React",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "Redux Toolkit",
+        "React Router"
+      ]
+    },
+    "styling": {
+      "title": "Styling & UI",
+      "items": [
+        "Tailwind CSS",
+        "CSS / SCSS",
+        "Responsive design",
+        "Flexbox / Grid"
+      ]
+    },
+    "api": {
+      "title": "Data & API",
+      "items": [
+        "REST API",
+        "Fetch / Axios",
+        "Async logic",
+        "Error handling"
+      ]
+    },
+    "tools": {
+      "title": "Tools & Workflow",
+      "items": [
+        "Git & GitHub",
+        "Vite",
+        "VS Code",
+        "Figma",
+        "npm"
+      ]
+    }
+  },
+
+  "experience": {
+    "title": "How I Use These Skills",
+    "text": "I use React with TypeScript to build scalable applications with reusable components and clear architecture. I work with REST APIs, manage state using Redux Toolkit and build responsive UI with Tailwind."
+  },
+
+  "principles": {
+    "title": "Engineering Principles",
+    "items": [
+      "Component-based architecture",
+      "Clean and readable code",
+      "Responsive-first approach",
+      "Accessibility basics",
+      "Performance awareness"
+    ]
+  },
+
+  "learning": {
+    "title": "Currently Learning",
+    "items": [
+      "Next.js",
+      "Advanced TypeScript",
+      "Performance optimization"
+    ]
+  },
+
+  "education": {
+    "title": "Education",
+    "text": "Bachelor's degree in Telecommunications and Radio Engineering. Strong analytical thinking and technical background."
+  },
+
+  "soft": {
+    "title": "Soft Skills",
+    "items": [
+      "Communication",
+      "Responsibility",
+      "Self-learning",
+      "Attention to detail"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contacts": "Contacts"
+  },
+
+  "projects": {
+    "phonehub": {
+      "title": "PhoneHub",
+      "description": "Phone catalog app with filtering, sorting and smooth navigation.",
+      "status": "completed",
+      "image": "/images/phonehub.png",
+      "href": "https://github.com/oskushnir/react-phone-catalog",
+      "tags": ["React", "TypeScript", "Redux Toolkit", "API"],
+      "features": [
+        "Dynamic catalog with filters and sorting",
+        "State management and loading states",
+        "Routing and clean navigation"
+      ]
+    },
+
+    "mosaic": {
+      "title": "Mosaic of Numbers",
+      "description": "2048 puzzle game with game logic, scoring and animations.",
+      "status": "completed",
+      "image": "/images/mosaic.png",
+      "href": "https://github.com/oskushnir/js-2048",
+      "tags": ["JavaScript", "CSS", "Game logic"],
+      "features": [
+        "Move/merge logic and score tracking",
+        "Keyboard controls",
+        "Smooth UI animations"
+      ]
+    },
+
+    "mybike": {
+      "title": "MyBike",
+      "description": "Responsive landing page with modern layout and clean UI.",
+      "status": "completed",
+      "image": "/images/mybike.png",
+      "href": "https://github.com/oskushnir/mybike-landing",
+      "tags": ["HTML", "CSS", "Responsive design"],
+      "features": [
+        "Pixel-perfect responsive layout",
+        "Reusable sections and components",
+        "Optimized typography and spacing"
+      ]
+    },
+
+    "ecocosmetics": {
+      "title": "Eco Cosmetics",
+      "description": "Landing page with responsive design and structured layout.",
+      "status": "completed",
+      "image": "/images/ecocosmetics.png",
+      "href": "https://github.com/oskushnir/eco-cosmetics-landing",
+      "tags": ["HTML", "CSS", "Responsive design"],
+      "features": [
+        "Responsive layout with Flexbox/Grid",
+        "Clean section structure",
+        "Modern UI composition"
+      ]
+    }
+  },
+
+  "buttons": {
+    "contact": "Contact me",
+    "project": "View project",
+    "projects": "View all projects",
+    "getInTouch": "Get in touch",
+    "send": "Send message",
+    "downloadCV": "Download CV",
+    "backHome": "Back to Home"
+  }
+}

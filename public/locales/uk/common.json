@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Головна",
+    "projects": "Проєкти",
+    "skills": "Навички",
+    "contacts": "Контакти"
+  },
+
+  "projects": {
+    "phonehub": {
+      "title": "PhoneHub",
+      "description": "Каталог телефонів з фільтрами, сортуванням та зручною навігацією.",
+      "status": "completed",
+      "image": "/images/phonehub.png",
+      "href": "https://github.com/oskushnir/react-phone-catalog",
+      "tags": ["React", "TypeScript", "Redux Toolkit", "API"],
+      "features": [
+        "Динамічний каталог з фільтрами та сортуванням",
+        "Керування станом і стани завантаження",
+        "Роутинг та зручна навігація"
+      ]
+    },
+
+    "mosaic": {
+      "title": "Mosaic of Numbers",
+      "description": "Гра 2048 з логікою руху/обʼєднання, рахунком та анімаціями.",
+      "status": "completed",
+      "image": "/images/mosaic.png",
+      "href": "https://github.com/oskushnir/js-2048",
+      "tags": ["JavaScript", "CSS", "Game logic"],
+      "features": [
+        "Логіка руху/обʼєднання та підрахунок балів",
+        "Керування з клавіатури",
+        "Плавні UI анімації"
+      ]
+    },
+
+    "mybike": {
+      "title": "MyBike",
+      "description": "Адаптивний лендинг з сучасним layout та чистим UI.",
+      "status": "completed",
+      "image": "/images/mybike.png",
+      "href": "https://github.com/oskushnir/mybike-landing",
+      "tags": ["HTML", "CSS", "Responsive design"],
+      "features": [
+        "Pixel-perfect адаптивна верстка",
+        "Перевикористовувані секції",
+        "Оптимізована типографіка та відступи"
+      ]
+    },
+
+    "ecocosmetics": {
+      "title": "Eco Cosmetics",
+      "description": "Лендинг з адаптивним дизайном та структурованою версткою.",
+      "status": "completed",
+      "image": "/images/ecocosmetics.png",
+      "href": "https://github.com/oskushnir/eco-cosmetics-landing",
+      "tags": ["HTML", "CSS", "Responsive design"],
+      "features": [
+        "Адаптивна верстка на Flexbox/Grid",
+        "Чиста структура секцій",
+        "Сучасна композиція UI"
+      ]
+    }
+  },
+
+  "buttons": {
+    "contact": "Зв'язатися",
+    "project": "Переглянути проєкт",
+    "projects": "Переглянути всі проєкти",
+    "getInTouch": "Зв'язатися",
+    "send": "Надіслати повідомлення",
+    "downloadCV": "Завантажити CV",
+    "backHome": "Назад на Головну"
+  }
+}

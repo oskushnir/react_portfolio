@@ -1,0 +1,36 @@
+{
+  "title": "Projects",
+  "subtitle": "A selection of my work — from landing pages to React applications.",
+  "intro": "Here you can explore my projects, technologies used and the key features I implemented.",
+
+  "filters": {
+    "title": "Filter by technology",
+    "all": "All"
+  },
+
+  "labels": {
+    "techStack": "Tech stack",
+    "features": "Key features",
+    "links": "Links",
+    "code": "Code",
+    "demo": "Live demo",
+    "status": "Status",
+    "completed": "Completed",
+    "inProgress": "In progress"
+  },
+
+  "highlights": {
+    "title": "What I focus on",
+    "items": [
+      "Responsive UI and clean layouts",
+      "Reusable components and readable code",
+      "Working with APIs and app state",
+      "Attention to UX details"
+    ]
+  },
+
+  "cta": {
+    "title": "Want to see more?",
+    "subtitle": "I can share additional work or walk you through the code in a quick call."
+  }
+}
